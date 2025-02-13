@@ -1,0 +1,1 @@
+![](https://github.com/nayandas69/Social-Media-Downloader/blob/main/assets/Demo.png?raw=true)
