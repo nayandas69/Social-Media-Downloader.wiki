@@ -1,167 +1,191 @@
-### **Social Media Downloader Wiki** 🌐✨  
+# 📚 Welcome to the Social Media Downloader Wiki! 🚀
 
-#### **Yo, Welcome to the SMD Squad!** 💻🎉  
-
-👋 **Hey fam!** You just found **the one-stop tool** for snagging all those viral moments, inspo reels, and epic memes straight from your fave platforms. Whether you’re here to grab videos for your playlist, save hilarious TikToks, or archive that fire IG post—you’re in the right place. 🎯  
+This is your **one-stop documentation hub** for using and contributing to the **Social Media Downloader** project. Whether you're a **user** or a **developer**, you'll find everything you need right here. 🔥
 
 ---
 
-### **What’s the Tea?** ☕📖  
-This wiki’s got you covered:  
-1. **[What Is This Magic?](#overview)** 💡  
-2. **[Installing Like a Pro](#installation-guide)** ⚙️  
-3. **[Features That Slay](#features)** 💎  
-4. **[How to Download Everything](#how-to-use)** 🛠️  
-5. **[Customize It, Your Way](#customization)** 🎨  
-6. **[FAQs & Fixes](#faqs--troubleshooting)** 🧠  
-7. **[Let’s Build Together](#contributing)** 🛠️  
-8. **[Play Nice, Legally](#legal)** ⚖️  
+## 📌 Table of Contents
+
+### 💡 [Introduction](#-introduction)
+- What is this tool?
+- Why use it?
+- Features at a glance
+
+### 🔧 [Installation Guide](#-installation-guide)
+- Installing via Python (pip)
+- Windows EXE & Linux setup
+- Dependencies
+
+### 🚀 [Usage](#-usage)
+- Quick start guide
+- Batch downloads
+- Advanced options
+- Downloading specific formats
+
+### ⚙️ [Configuration](#-configuration)
+- Default settings & customization
+- Changing download directory
+- Format selection
+- Enabling logging & debug mode
+
+### 💻 [Developer Guide](#-developer-guide)
+- Cloning & setting up the project
+- Contributing to the repo
+- Building your own executable
+- Running tests & debugging
+
+### ❓ [FAQ & Troubleshooting](#-faq--troubleshooting)
+- Common issues & fixes
+- Feature requests
+- Where to get help
+- Updating & maintaining the tool
+
+### ⚖️ [Legal & Ethics](#-legal--ethics)
+- What’s allowed & what’s not
+- Compliance with platform rules
+- Responsible use
+
+---
+![](https://github.com/nayandas69/Social-Media-Downloader/blob/main/assets/Demo.png?raw=true)
+## 💡 Introduction
+
+**Social Media Downloader** is an open-source CLI tool for downloading videos from **YouTube, TikTok, Instagram, and Facebook**. It's designed to be **fast, user-friendly, and multi-platform**. 🔥
+
+### 🌟 Why Use It?
+✅ Simple & lightweight – just run a command and get your video 🎥  
+✅ Supports multiple platforms – YouTube, TikTok, Instagram, Facebook 🔄  
+✅ Choose your format – MP4, MP3, HD, and more! 🎵  
+✅ Free, open-source & constantly improving! 🛠️  
+✅ Batch download support – Download multiple videos at once 🎞️
+✅ Regular updates & active community support! 🌍
 
 ---
 
-### **Overview** 🪩✨  
+## 🔧 Installation Guide
 
-**Social Media Downloader v1.0.4** is your digital BFF for snagging content from:  
-- 🎥 **YouTube**: Long vids, short vibes—it’s all here.  
-- 🎶 **TikTok**: Snag those audios and dance challenges.  
-- 📸 **Instagram**: From reels to posts, we got you.  
-- 💬 **Facebook**: Yup, we even handle the FB crowd.  
+### 🐍 **For Python Users**
+```sh
+pip install social-media-downloader
+```
+💡 Run `social-media-downloader` from the terminal to start using it!
 
-This tool’s about making your life easier while keeping things super aesthetic. **Fast. Fun. Effortless.** 🎯  
+### 🖥️ **Windows EXE (No Python Needed)**
+- Download the latest EXE from [GitHub Releases](https://github.com/nayandas69/Social-Media-Downloader/releases)
+- **Double-click & run!** No setup needed.
 
----
+### 🐧 **Linux Setup**
+```sh
+sudo chmod +x social-media-downloader
+./social-media-downloader
+```
 
-### **Installation Guide** 📥  
-
-#### **Windows** 🖥️  
-1. **Grab Python** from [python.org](https://www.python.org/downloads/). Don’t forget to check "Add Python to PATH" during setup!  
-2. Install the downloader:  
-   ```cmd  
-   pip install social-media-downloader  
-   ```  
-3. Launch it like a pro:  
-   ```cmd  
-   social-media-downloader  
-   ```  
-
-#### **MacOS** 🍎  
-1. Use Homebrew to install Python:  
-   ```bash  
-   brew install python  
-   ```  
-2. Install the downloader:  
-   ```bash  
-   pip install social-media-downloader  
-   ```  
-3. Run it:  
-   ```bash  
-   social-media-downloader  
-   ```  
-
-#### **Linux** 🐧  
-1. Install Python for your distro:  
-   ```bash  
-   sudo apt install python3 python3-pip  # Ubuntu/Debian  
-   sudo dnf install python3 python3-pip  # Fedora/RHEL  
-   sudo pacman -S python python-pip  # Arch-based  
-   ```  
-2. Get the tool:  
-   ```bash  
-   pip install social-media-downloader  
-   ```  
-3. Start it up:  
-   ```bash  
-   social-media-downloader  
-   ```  
-
-💡 **Pro Hack:** Want crystal-clear MP3s or buttery-smooth merges? Install **FFmpeg**. It’s the secret sauce. 🎶  
+📢 **Note:** Ensure **FFmpeg** is installed for full functionality!
 
 ---
 
-### **Features That Slay** 💎🔥  
+## 🚀 Usage
 
-Why this tool? **Because it’s a total beast:**  
-- 🌐 **Offline Detection**: Catches when you’re offline and gently reminds you to reconnect.  
-- 🎧 **MP3 Quality Control**: 128 kbps? 192? Full-on 320 kbps? Pick your vibe.  
-- 📜 **Batch Mode**: Dump all your links in a file. Sit back. Relax. We got it.  
-- 📝 **Logs/History**: Every win and L, saved. Transparency is key, fam.  
-- 🏎️ **Speed Demon**: Fast downloads = Happy vibes.  
+### ✨ Quick Start
+```sh
+social-media-downloader <video_url>
+```
+💡 Just paste a link & follow on-screen prompts!
 
----
+### 📂 Batch Download
+```sh
+social-media-downloader --batch urls.txt
+```
+_Add multiple links in a text file and download all at once!_
 
-### **How to Use** 🛠️  
+### 🎯 Advanced Options
+```sh
+social-media-downloader --format best
+```
+💡 Select a **specific format**, enable **debugging**, or apply **custom configurations**.
 
-#### **1️⃣ One Link At a Time:**  
-Open the tool. Drop your URL. Easy:  
-```bash  
-social-media-downloader  
-```  
-
-#### **2️⃣ Batch Mode (Multitask Like a Boss):**  
-Make a `.txt` file with all your URLs (one per line). Then:  
-```bash  
-social-media-downloader -batch my_urls.txt  
-```  
-
----
-
-### **Customization** 🎨  
-
-Feel like tweaking things? Pop open the `config.json` file to:  
-- Set your default download folder.  
-- Adjust MP3 download quality.  
-- Fine-tune batch settings.  
-
-Your vibe, your rules. ✨  
+### 🔍 Downloading Specific Formats
+To download only **audio**:
+```sh
+social-media-downloader --format mp3 <video_url>
+```
+To download **HD videos**:
+```sh
+social-media-downloader --format bestvideo <video_url>
+```
 
 ---
 
-### **FAQs & Troubleshooting** 🤔💡  
+## ⚙️ Configuration
 
-#### **Q: "Why isn’t my video downloading?"**  
-A: Let’s troubleshoot:  
-- Check if your internet is alive (no bars = no vibes). 🌐  
-- Make sure the video is **public**, not private.  
+You can customize settings in `config.json`. Default options include:
+- **Download directory** (`media/` by default)
+- **MP3 Quality** (`192kbps` default)
+- **History tracking** (enabled by default)
+- **Enable logging** (`True` for debugging issues)
 
-#### **Q: "Why is my MP3 sounding meh?"**  
-A: Did you skip installing **FFmpeg**? If yes, go grab it—it’s the audio wizard you need. 🎧  
-
-#### **Q: "What platforms can I use?"**  
-A: Right now, you can download from:  
-- **YouTube**  
-- **TikTok**  
-- **Instagram**  
-- **Facebook**  
-
-#### **Still stuck?** Hit us up on [GitHub Issues](https://github.com/nayandas69/Social-Media-Downloader/issues).  
+_Edit `config.json` to tweak these settings._
 
 ---
 
-### **Let’s Build Together** 🤝💻  
+## 💻 Developer Guide
 
-Feel like contributing? Join the squad:  
-1. **Fork the repo.**  
-2. Add your magic.  
-3. Send in your PR (pull request) for a vibe-check.  
+### 🔗 Clone & Run Locally
+```sh
+git clone https://github.com/nayandas69/Social-Media-Downloader.git
+cd Social-Media-Downloader
+pip install -r requirements.txt
+python downloader.py
+```
 
-We’re all about building together and vibing along the way. 🌟  
+### 🔧 Build EXE/Linux Binary
+```sh
+pyinstaller --onefile downloader.py  # Windows or `python -m PyInstaller --onefile --icon=assets/logo.ico downloader.py`
+chmod +x downloader && ./downloader  # Linux
+```
+
+### 🛠 Running Tests & Debugging
+```sh
+pytest  # Run unit tests
+python downloader.py --debug  # Enable debug mode
+```
+
+_Ready to contribute? Open a PR! 🤝_
 
 ---
 
-### **Legal Stuff** ⚖️  
-Hey, don’t be sus. Use this tool for **personal use only**. Stay on the right side of the internet and don’t get caught in 4K breaking laws. 🛑  
+## ❓ FAQ & Troubleshooting
+
+### ❔ **Why is my download failing?**
+- Ensure your URL is **public** and not restricted.
+- Check your **internet connection**.
+- Install **FFmpeg** for full functionality.
+- Run with `--debug` mode to get detailed error logs.
+
+### ❔ **Can I download private videos?**
+🚫 No. This tool **only supports public content**.
+
+### ❔ **How do I update the tool?**
+```sh
+pip install --upgrade social-media-downloader
+```
+
+### ❔ **Where can I request a new feature?**
+Drop a request on the [GitHub Issues Page](https://github.com/nayandas69/Social-Media-Downloader/issues)!
 
 ---
 
-### **Squad Goals? Connect With Us!** 🌐  
+## ⚖️ Legal & Ethics
 
-👾 **Bugged Out?** [Log it here](https://github.com/nayandas69/Social-Media-Downloader/issues).  
-🛠️ **Wanna Code?** Fork, tweak, and PR your magic.  
-💬 **Chat Vibes?** Join our [Discord fam](https://discord.gg/skHyssu).  
+🚨 **This tool is for personal use only.** Do NOT:
+- Download **copyrighted or private content**.
+- Repost videos **without credit**.
+- Violate **YouTube, Instagram, Facebook, or TikTok’s** policies.
+
+💀 **Use responsibly! Not our fault if you break rules.**
 
 ---
 
-<div align="center">  
-  <h3>✨ Download It. Flex It. Own It. ✨</h3>  
-  <p>Because the internet’s best content deserves a spot in your library. 📚</p>  
-</div>  
+## 🎉 Thank You for Using Social Media Downloader!
+💙 **Made with love by Nayan Das & the open-source community.**
+📢 Need help? Join our [Discord](https://discord.gg/skHyssu)! 🚀
+
